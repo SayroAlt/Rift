@@ -289,3 +289,42 @@ pub struct MeshSummary {
     pub unique_chunks: i64,
     pub active_transfers: i64,
 }
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct TransferRecord {
+    pub transfer_id: String,
+    pub file_id: Option<String>,
+    pub virtual_path: String,
+    pub source_node_id: String,
+    pub target_node_id: String,
+    pub direction: TransferDirection,
+    pub transport: TransportKind,
+    pub status: TransferStatus,
+    pub total_bytes: i64,
+    pub transferred_bytes: i64,
+    pub avg_speed_bps: i64,
+    pub error_message: Option<String>,
+    pub started_at: Option<DateTime<Utc>>,
+    pub completed_at: Option<DateTime<Utc>>,
+    pub created_at: DateTime<Utc>,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+#[serde(rename_all = "snake_case")]
+pub enum ClipboardContentType {
+    Text,
+    ImagePng,
+    Url,
+    FileRef,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ClipboardItem {
+    pub clip_id: String,
+    pub origin_node_id: String,
+    pub content_type: ClipboardContentType,
+    pub payload_text: Option<String>,
+    pub payload_hash: String,
+    pub size_bytes: i64,
+    pub created_at: DateTime<Utc>,
+}

@@ -21,6 +21,9 @@ pub enum NexusError {
     #[error("permission denied: {0}")]
     PermissionDenied(String),
 
+    #[error("pairing failed: {0}")]
+    PairingFailed(String),
+
     #[error("entity not found: {0}")]
     NotFound(String),
 
