@@ -1,8 +1,8 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "NexusMesh",
+  "productName": "Rift",
   "version": "0.1.0",
-  "identifier": "io.nexusmesh.app",
+  "identifier": "io.rift.app",
   "build": {
     "beforeDevCommand": "npm run dev",
     "devUrl": "http://localhost:1420",
@@ -14,7 +14,7 @@
     "windows": [
       {
         "label": "main",
-        "title": "NexusMesh — Unified P2P Storage Mesh",
+        "title": "Rift — Unified P2P Storage Mesh",
         "width": 1280,
         "height": 820,
         "minWidth": 960,

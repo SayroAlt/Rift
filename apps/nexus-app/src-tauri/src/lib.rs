@@ -19,7 +19,7 @@ async fn get_app_status(state: tauri::State<'_, AppState>) -> Result<serde_json:
         .map_err(|e| e.to_string())?;
 
     Ok(serde_json::json!({
-        "app": "NexusMesh",
+        "app": "Rift",
         "version": env!("CARGO_PKG_VERSION"),
         "device_name": state.config.device_name,
         "webdav_port": state.config.vfs.webdav_port,
