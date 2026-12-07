@@ -1,0 +1,20 @@
+{
+  "name": "nexusmesh-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "NexusMesh — Cross-platform P2P encrypted storage pooling & mesh sync",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:desktop": "npm --workspace @nexusmesh/app run tauri dev",
+    "dev:web": "npm --workspace @nexusmesh/app run dev",
+    "build:desktop": "npm --workspace @nexusmesh/app run tauri build",
+    "build:android": "npm --workspace @nexusmesh/app run tauri android build",
+    "build:ios": "npm --workspace @nexusmesh/app run tauri ios build",
+    "typecheck": "npm --workspace @nexusmesh/app run typecheck",
+    "rust:check": "cargo check --workspace",
+    "rust:test": "cargo test --workspace",
+    "daemon:run": "cargo run -p nexus-daemon"
+  }
+}

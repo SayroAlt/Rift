@@ -1,0 +1,23 @@
+[package]
+name = "nexus-crypto"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "Zero-Trust E2EE (XChaCha20-Poly1305), Ed25519 identities, PAKE pairing, and Blake3 chunking"
+
+[dependencies]
+nexus-core.workspace = true
+blake3.workspace = true
+chacha20poly1305.workspace = true
+ed25519-dalek.workspace = true
+x25519-dalek.workspace = true
+hkdf.workspace = true
+sha2.workspace = true
+argon2.workspace = true
+rand.workspace = true
+zeroize.workspace = true
+hex.workspace = true
+base64.workspace = true
+serde.workspace = true
+thiserror.workspace = true

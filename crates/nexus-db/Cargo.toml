@@ -1,0 +1,18 @@
+[package]
+name = "nexus-db"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+description = "SQLite persistence layer, migrations, and file/chunk/node indexing for NexusMesh"
+
+[dependencies]
+nexus-core.workspace = true
+sqlx.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+uuid.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
